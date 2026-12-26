@@ -5,7 +5,7 @@ Get started migrating your project to the Swift 6 language mode.
 Enabling complete concurrency checking in a module can yield many data-race
 safety issues reported by the compiler.
 Hundreds, possibly even thousands of warnings are not uncommon.
-When faced with a such a large number of problems,
+When faced with such a large number of problems,
 especially if you are just beginning to learn about Swift's data isolation
 model, this can feel insurmountable.
 
@@ -95,7 +95,7 @@ follow-on refactoring opportunities to introduce a safer isolation mechanism.
 
 ## Iteration
 
-At first, you'll likely be employing techniques to disable or workaround
+At first, you'll likely be employing techniques to disable or work around
 data isolation problems.
 Once you feel like you've reached the stopping point for a higher-level module,
 target one of its dependencies that has required a workaround.
