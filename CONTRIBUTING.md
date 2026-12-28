@@ -1,6 +1,6 @@
 # Contributing to the Swift Migration Guide
 
-## Welcome the Swift community!
+## Welcome to the Swift community!
 
 Contributions to the Swift project are welcomed and encouraged!
 Please see the [Contributing to Swift guide](https://www.swift.org/contributing/)
